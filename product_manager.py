@@ -20,3 +20,11 @@ class ProductManager:
         total = sum(p.price * p.quantity for p in self.products)
         print(f"Ukupna vrijednost cijelokupnog inventara: {total}")
         return total
+    
+    def remove_product(self):
+        original_count = [p for p in self.products if p.name != product.name]
+
+        if len(self.products) < original_count:
+            print(f"Proizvod {product.name} je ukolnjen.")
+        else:
+            print(f"Proivod {product.name} nije pronađen.")
